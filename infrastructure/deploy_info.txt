@@ -1,0 +1,7 @@
+INSTANCE_ID=i-08de6bcb8bcc31786
+PUBLIC_IP=52.6.52.151
+RDS_ENDPOINT=clinical-scribe-db.cgdmucm0anmd.us-east-1.rds.amazonaws.com
+KEY_FILE=/Users/huangdong/.ssh/clinical-scribe-key.pem
+DOMAIN=52.6.52.151.nip.io
+AWS_SECRET_NAME=clinical-scribe/prod
+REGION=us-east-1

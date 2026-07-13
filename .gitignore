@@ -1,0 +1,22 @@
+# Never commit secrets or credentials
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.pyc
+__pycache__/
+.venv/
+venv/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# AWS
+.aws/
