@@ -43,7 +43,7 @@ only accepts inbound 5432 from the EC2 instance's security group, not `0.0.0.0/0
 
 ---
 
-## Implementation approach, by requirement
+## Implementation approach
 
 ### Auth & multi-role access
 JWT access tokens (15–30 min) plus a separate, hashed, rotating refresh token, both
